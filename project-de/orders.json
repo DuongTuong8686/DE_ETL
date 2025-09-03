@@ -1,0 +1,1322 @@
+[
+  {
+    "order_id": 1,
+    "customer": {
+      "id": 101,
+      "name": "Jodi Hernandez",
+      "email": "oscar13@gmail.com"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 4,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 480
+  },
+  {
+    "order_id": 2,
+    "customer": {
+      "id": 102,
+      "name": "Mary Jones",
+      "email": "ahall@jones-evans.biz"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 1,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 25
+  },
+  {
+    "order_id": 3,
+    "customer": {
+      "id": 103,
+      "name": "Debra Fritz",
+      "email": "scott78@bryant.com"
+    },
+    "items": [
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 2,
+        "price": 60
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 2,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 820
+  },
+  {
+    "order_id": 4,
+    "customer": {
+      "id": 104,
+      "name": "Sonya Mcmillan",
+      "email": "nwashington@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 100
+  },
+  {
+    "order_id": 5,
+    "customer": {
+      "id": 105,
+      "name": "Sharon Lewis",
+      "email": "krodriguez@mack.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 3,
+        "price": 300
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 2,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1300
+  },
+  {
+    "order_id": 6,
+    "customer": {
+      "id": 106,
+      "name": "Brandon Jenkins",
+      "email": "barkerchristian@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 1,
+        "price": 350
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 3,
+        "price": 60
+      },
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 4,
+        "price": 120
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 2,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 4010
+  },
+  {
+    "order_id": 7,
+    "customer": {
+      "id": 107,
+      "name": "Lindsey Garza",
+      "email": "paulsmith@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 2,
+        "price": 1500
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 4,
+        "price": 12
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3048
+  },
+  {
+    "order_id": 8,
+    "customer": {
+      "id": 108,
+      "name": "Joe Webb",
+      "email": "kaitlinbowman@gmail.com"
+    },
+    "items": [
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 3,
+        "price": 300
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 2,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1200
+  },
+  {
+    "order_id": 9,
+    "customer": {
+      "id": 109,
+      "name": "David Arnold",
+      "email": "gmonroe@gmail.com"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 3,
+        "price": 350
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 3,
+        "price": 300
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2190
+  },
+  {
+    "order_id": 10,
+    "customer": {
+      "id": 110,
+      "name": "Nancy Glenn",
+      "email": "amy03@kim-smith.biz"
+    },
+    "items": [
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 3,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1050
+  },
+  {
+    "order_id": 11,
+    "customer": {
+      "id": 111,
+      "name": "Catherine Murray",
+      "email": "nyork@harris.com"
+    },
+    "items": [
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 4,
+        "price": 12
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 2,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2248
+  },
+  {
+    "order_id": 12,
+    "customer": {
+      "id": 112,
+      "name": "Tara Martin",
+      "email": "maynardlinda@harris.net"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 1,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 120
+  },
+  {
+    "order_id": 13,
+    "customer": {
+      "id": 113,
+      "name": "Angela Nelson",
+      "email": "kennedycharles@wheeler.com"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 3,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 360
+  },
+  {
+    "order_id": 14,
+    "customer": {
+      "id": 114,
+      "name": "Sara Lee MD",
+      "email": "ginafox@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 2,
+        "price": 60
+      },
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 1,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 510
+  },
+  {
+    "order_id": 15,
+    "customer": {
+      "id": 115,
+      "name": "Robert Brown",
+      "email": "thomas95@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 4,
+        "price": 60
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 1,
+        "price": 12
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 252
+  },
+  {
+    "order_id": 16,
+    "customer": {
+      "id": 116,
+      "name": "Craig Williams",
+      "email": "vanessaliu@martinez-rivera.net"
+    },
+    "items": [
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 3,
+        "price": 350
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 4,
+        "price": 120
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 1,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3380
+  },
+  {
+    "order_id": 17,
+    "customer": {
+      "id": 117,
+      "name": "James Serrano",
+      "email": "abigailmitchell@contreras.com"
+    },
+    "items": [
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 1,
+        "price": 350
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 4,
+        "price": 300
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1790
+  },
+  {
+    "order_id": 18,
+    "customer": {
+      "id": 118,
+      "name": "Scott Ford",
+      "email": "racheldudley@poole-frazier.net"
+    },
+    "items": [
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 4,
+        "price": 150
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 4,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 6600
+  },
+  {
+    "order_id": 19,
+    "customer": {
+      "id": 119,
+      "name": "Scott Klein",
+      "email": "hayeslisa@snyder.org"
+    },
+    "items": [
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 1,
+        "price": 150
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 4,
+        "price": 12
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 198
+  },
+  {
+    "order_id": 20,
+    "customer": {
+      "id": 120,
+      "name": "Kara Colon",
+      "email": "tonycampbell@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 4,
+        "price": 350
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 4,
+        "price": 12
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1448
+  },
+  {
+    "order_id": 21,
+    "customer": {
+      "id": 121,
+      "name": "Glenda Gordon",
+      "email": "devon18@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 2,
+        "price": 1500
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 4,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3580
+  },
+  {
+    "order_id": 22,
+    "customer": {
+      "id": 122,
+      "name": "Kurt Christensen",
+      "email": "paigebaker@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 1,
+        "price": 25
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 2,
+        "price": 350
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 4,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 6965
+  },
+  {
+    "order_id": 23,
+    "customer": {
+      "id": 123,
+      "name": "Priscilla Herrera",
+      "email": "melaniewright@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 1,
+        "price": 120
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 3,
+        "price": 350
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 4,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2570
+  },
+  {
+    "order_id": 24,
+    "customer": {
+      "id": 124,
+      "name": "Cody Edwards",
+      "email": "zallison@rivera.com"
+    },
+    "items": [
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 4,
+        "price": 150
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 2,
+        "price": 350
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 2,
+        "price": 300
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 3,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2260
+  },
+  {
+    "order_id": 25,
+    "customer": {
+      "id": 125,
+      "name": "Neil Rasmussen",
+      "email": "collinskathryn@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 2,
+        "price": 300
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 3,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1050
+  },
+  {
+    "order_id": 26,
+    "customer": {
+      "id": 126,
+      "name": "Lauren Rodgers",
+      "email": "olawson@davidson-perez.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 240
+  },
+  {
+    "order_id": 27,
+    "customer": {
+      "id": 127,
+      "name": "Angela Rodriguez",
+      "email": "moodywayne@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 4,
+        "price": 1500
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 4,
+        "price": 350
+      },
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 7640
+  },
+  {
+    "order_id": 28,
+    "customer": {
+      "id": 128,
+      "name": "James Leblanc",
+      "email": "michaelrich@erickson-scott.org"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 1,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 1500
+  },
+  {
+    "order_id": 29,
+    "customer": {
+      "id": 129,
+      "name": "Amy Edwards",
+      "email": "knolan@rogers.biz"
+    },
+    "items": [
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 4,
+        "price": 350
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 2,
+        "price": 350
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 4,
+        "price": 60
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 2,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2640
+  },
+  {
+    "order_id": 30,
+    "customer": {
+      "id": 130,
+      "name": "Christopher Frank DDS",
+      "email": "edward01@brewer.org"
+    },
+    "items": [
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 3,
+        "price": 12
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 1,
+        "price": 350
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 3,
+        "price": 60
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 566
+  },
+  {
+    "order_id": 31,
+    "customer": {
+      "id": 131,
+      "name": "Alfred Williamson",
+      "email": "paigegreen@santos.net"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 3,
+        "price": 1500
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 4,
+        "price": 350
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 2,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 6440
+  },
+  {
+    "order_id": 32,
+    "customer": {
+      "id": 132,
+      "name": "Mary Nunez",
+      "email": "mccarthyjennifer@gmail.com"
+    },
+    "items": [
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 2,
+        "price": 300
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 2,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 650
+  },
+  {
+    "order_id": 33,
+    "customer": {
+      "id": 133,
+      "name": "Ashley Hall",
+      "email": "jose39@bentley.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 1,
+        "price": 25
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 1,
+        "price": 120
+      },
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 4,
+        "price": 120
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 3,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 5125
+  },
+  {
+    "order_id": 34,
+    "customer": {
+      "id": 134,
+      "name": "Brian Johnson",
+      "email": "aprilwright@skinner-duncan.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 1,
+        "price": 60
+      },
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 3,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 520
+  },
+  {
+    "order_id": 35,
+    "customer": {
+      "id": 135,
+      "name": "Amy Mcmillan",
+      "email": "changjames@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 1,
+        "price": 350
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 3,
+        "price": 120
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 4,
+        "price": 1500
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 1,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 6735
+  },
+  {
+    "order_id": 36,
+    "customer": {
+      "id": 136,
+      "name": "Olivia Gomez",
+      "email": "michaelvasquez@ramos.com"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 2,
+        "price": 350
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2300
+  },
+  {
+    "order_id": 37,
+    "customer": {
+      "id": 137,
+      "name": "Kyle James",
+      "email": "huffrachel@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 2,
+        "price": 25
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 290
+  },
+  {
+    "order_id": 38,
+    "customer": {
+      "id": 138,
+      "name": "Brett Figueroa",
+      "email": "mcdonaldpaul@mcclain.com"
+    },
+    "items": [
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 2,
+        "price": 1500
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 1,
+        "price": 12
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 4,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3612
+  },
+  {
+    "order_id": 39,
+    "customer": {
+      "id": 139,
+      "name": "Reginald Williams",
+      "email": "williamburns@martinez.com"
+    },
+    "items": [
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 3,
+        "price": 150
+      },
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 4,
+        "price": 350
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 1,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3350
+  },
+  {
+    "order_id": 40,
+    "customer": {
+      "id": 140,
+      "name": "Jacqueline Copeland",
+      "email": "elizabethbartlett@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 240
+  },
+  {
+    "order_id": 41,
+    "customer": {
+      "id": 141,
+      "name": "Chris Gamble",
+      "email": "arodriguez@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 2,
+        "price": 1500
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 2,
+        "price": 60
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 3220
+  },
+  {
+    "order_id": 42,
+    "customer": {
+      "id": 142,
+      "name": "James Chen",
+      "email": "rachel08@cruz-wilkins.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 4,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 480
+  },
+  {
+    "order_id": 43,
+    "customer": {
+      "id": 143,
+      "name": "Peggy Noble",
+      "email": "don85@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 1,
+        "price": 12
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 1,
+        "price": 300
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 312
+  },
+  {
+    "order_id": 44,
+    "customer": {
+      "id": 144,
+      "name": "Whitney Gonzalez",
+      "email": "melissa06@jones.org"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 4,
+        "price": 120
+      },
+      {
+        "product_id": 208,
+        "product_name": "Router Wifi TP-Link",
+        "quantity": 4,
+        "price": 60
+      },
+      {
+        "product_id": 209,
+        "product_name": "Máy in Canon LBP 2900",
+        "quantity": 1,
+        "price": 150
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 870
+  },
+  {
+    "order_id": 45,
+    "customer": {
+      "id": 145,
+      "name": "Amanda Kidd",
+      "email": "donovantiffany@hotmail.com"
+    },
+    "items": [
+      {
+        "product_id": 202,
+        "product_name": "Chuột Logitech",
+        "quantity": 4,
+        "price": 25
+      },
+      {
+        "product_id": 204,
+        "product_name": "Màn hình Samsung 27 inch",
+        "quantity": 2,
+        "price": 300
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 700
+  },
+  {
+    "order_id": 46,
+    "customer": {
+      "id": 146,
+      "name": "Hunter Ballard",
+      "email": "wturner@glenn-hinton.info"
+    },
+    "items": [
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 3,
+        "price": 350
+      },
+      {
+        "product_id": 207,
+        "product_name": "USB Kingston 32GB",
+        "quantity": 3,
+        "price": 12
+      },
+      {
+        "product_id": 210,
+        "product_name": "Ghế gaming DXRacer",
+        "quantity": 3,
+        "price": 350
+      },
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 2376
+  },
+  {
+    "order_id": 47,
+    "customer": {
+      "id": 147,
+      "name": "Mr. Jason Martin PhD",
+      "email": "stacey88@lambert-glover.com"
+    },
+    "items": [
+      {
+        "product_id": 205,
+        "product_name": "Tai nghe Sony WH-1000XM4",
+        "quantity": 2,
+        "price": 350
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 700
+  },
+  {
+    "order_id": 48,
+    "customer": {
+      "id": 148,
+      "name": "Kelly Marsh",
+      "email": "tkrause@gmail.com"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 4,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 480
+  },
+  {
+    "order_id": 49,
+    "customer": {
+      "id": 149,
+      "name": "Sarah Ramirez",
+      "email": "dustinolson@yahoo.com"
+    },
+    "items": [
+      {
+        "product_id": 206,
+        "product_name": "Ổ cứng SSD Samsung 1TB",
+        "quantity": 3,
+        "price": 120
+      },
+      {
+        "product_id": 201,
+        "product_name": "Laptop Dell",
+        "quantity": 3,
+        "price": 1500
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 4860
+  },
+  {
+    "order_id": 50,
+    "customer": {
+      "id": 150,
+      "name": "Aaron Moreno",
+      "email": "danaswanson@bowman.com"
+    },
+    "items": [
+      {
+        "product_id": 203,
+        "product_name": "Bàn phím cơ Razer",
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "order_date": "30/08/2025",
+    "total_amount": 240
+  }
+]
